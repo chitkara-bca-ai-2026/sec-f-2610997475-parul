@@ -1,0 +1,36 @@
+/* Universal selector: default text color for all elements. */
+* {
+  color: darkgrey;
+}
+
+/* Element selector: paragraph text is dark green. */
+p {
+  color: darkgreen;
+}
+
+/* Class selector: event information section background. */
+.event-info {
+  background-color: lightyellow;
+  padding: 1rem;
+}
+
+/* ID selector: main heading background. */
+#main-heading {
+  background-color: lightblue;
+  padding: 0.75rem;
+}
+
+/* Grouping selector: heading and paragraphs share a light grey background. */
+h1,
+p {
+  background-color: lightgrey;
+}
+
+/* Specific span colors override the universal selector. */
+.event-name {
+  color: blue;
+}
+
+.venue {
+  color: red;
+}
